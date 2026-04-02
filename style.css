@@ -1,0 +1,314 @@
+}
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #0b1f3a;
+    color: white;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.logo-text strong {
+    display: block;
+    font-size: 16px;
+}
+
+.logo-text span {
+    font-size: 12px;
+    color: #ccc;
+}
+
+/* Nav */
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #00c3ff;
+}
+
+/* Hero Section */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    color: white;
+    text-align: center;
+    max-width: 600px;
+}
+
+/* Buttons */
+.cta-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #00c3ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.cta-btn:hover {
+    background: #009ec2;
+}
+
+/* Features */
+.features {
+    display: flex;
+    gap: 20px;
+    padding: 60px 40px;
+    background: #f5f5f5;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card span {
+    font-size: 24px;
+    color: #00c3ff;
+}
+
+/* Admissions */
+.admissions {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.requirements-list {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.requirements-list li {
+    margin: 10px 0;
+}
+
+/* Footer */
+footer {
+    background: #0b1f3a;
+    color: white;
+    padding: 40px;
+}
+
+.footer-grid {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-col h4 {
+    margin-bottom: 10px;
+}
+
+.foot-links a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    margin: 5px 0;
+}
+
+.foot-links a:hover {
+    color: #00c3ff;
+}
+body {
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: white;
+}
+
+.logo strong { display: block; font-size: 1.2rem; color: #004d40; }
+.logo span { font-size: 0.8rem; color: #666; }
+
+nav ul { display: flex; list-style: none; }
+nav ul li { margin-left: 20px; }
+nav ul li a { text-decoration: none; color: #333; font-weight: 500; }
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                url('My school.jpg');
+                display: flex;
+flex-direction: column;
+justify-content: center;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 700px;
+    color: white;
+}
+
+.cta-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #ff9800;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+}
+
+/* Features */
+.features {
+    display: flex;
+    gap: 20px;
+    padding: 50px 5%;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 300px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.card span { color: #004d40; font-weight: bold; font-size: 1.5rem; }
+
+/* Admissions Section */
+.admissions {
+    padding: 80px 5%;
+    background-color: #e0f2f1; /* A very light green to match the school theme */
+    text-align: center;
+}
+
+.admissions h2 {
+    color: #004d40;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.admissions-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.requirements-list {
+    list-style: none;
+    margin: 30px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.requirements-list li {
+    background: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    font-weight: 500;
+}
+
+
+/* Footer */
+footer {
+    background: #004d40;
+    color: white;
+    padding: 40px 5%;
+}
+
+.footer-grid {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.foot-links a {
+    display: inline-block;
+    background: rgba(255,255,255,0.1);
+    padding: 8px 15px;
+    margin-right: 10px;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+/* Responsiveness (Mobile View) */
+@media (max-width: 768px) {
+    header { flex-direction: column; text-align: center; }
+    nav ul { margin-top: 15px; }
+    .hero h1 { font-size: 1.5rem; }
+    .footer-grid { flex-direction: column; text-align: center; }
+}
